@@ -1,0 +1,24 @@
+# macOS metadata
+.DS_Store
+
+# Xcode user-specific state and build output
+xcuserdata/
+*.xcuserstate
+xcschememanagement.plist
+DerivedData/
+build/
+
+# Build number, written before every build (see Config/Version.xcconfig)
+Config/BuildNumber.xcconfig
+
+# Private download URLs (see Config/PrivateResourceURLs.example.h)
+PrivateResourceURLs.h
+
+# ROMs and system software must never be published
+*.ROM
+*.rom
+*.img
+*.dsk
+*.hda
+*.dc42
+*.zip

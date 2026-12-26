@@ -1,0 +1,520 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXFileReference section */
+		A03604000000000000000001 /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Version.xcconfig; path = Config/Version.xcconfig; sourceTree = "<group>"; };
+		A03604000000000000000002 /* BuildNumber.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = BuildNumber.xcconfig; path = Config/BuildNumber.xcconfig; sourceTree = "<group>"; };
+		A03604000000000000000003 /* PrivateResourceURLs.example.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = PrivateResourceURLs.example.h; path = Config/PrivateResourceURLs.example.h; sourceTree = "<group>"; };
+		A03604000000000000000004 /* bump_build_number.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; name = bump_build_number.sh; path = Scripts/bump_build_number.sh; sourceTree = "<group>"; };
+		A03604000000000000000005 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		A03604000000000000000006 /* LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = LICENSE.txt; sourceTree = "<group>"; };
+		A03604000000000000000007 /* Mini vMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Mini vMac.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A03604000000000000000008 /* Mini vMac Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Mini vMac Tests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A03604000000000000000009 /* Exceptions for "Core" folder in "Mini vMac Mac" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Upstream/ADBEMDEV.c,
+				Upstream/ASCEMDEV.c,
+				Upstream/GLOBGLUE.c,
+				Upstream/IWMEMDEV.c,
+				Upstream/KBRDEMDV.c,
+				Upstream/M68KITAB.c,
+				Upstream/MINEM68K.c,
+				Upstream/MOUSEMDV.c,
+				Upstream/PROGMAIN.c,
+				Upstream/ROMEMDEV.c,
+				Upstream/RTCEMDEV.c,
+				Upstream/SCCEMDEV.c,
+				Upstream/SCRNEMDV.c,
+				Upstream/SCSIEMDV.c,
+				Upstream/SNDEMDEV.c,
+				Upstream/SONYEMDV.c,
+				Upstream/VIA2EMDV.c,
+				Upstream/VIAEMDEV.c,
+				Upstream/VIDEMDEV.c,
+			);
+			target = A0360400000000000000000A /* Mini vMac Mac */;
+		};
+		A0360400000000000000000B /* Exceptions for "Core" folder in "Mini vMac Tests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Upstream/ADBEMDEV.c,
+				Upstream/ASCEMDEV.c,
+				Upstream/GLOBGLUE.c,
+				Upstream/IWMEMDEV.c,
+				Upstream/KBRDEMDV.c,
+				Upstream/M68KITAB.c,
+				Upstream/MINEM68K.c,
+				Upstream/MOUSEMDV.c,
+				Upstream/PROGMAIN.c,
+				Upstream/ROMEMDEV.c,
+				Upstream/RTCEMDEV.c,
+				Upstream/SCCEMDEV.c,
+				Upstream/SCRNEMDV.c,
+				Upstream/SCSIEMDV.c,
+				Upstream/SNDEMDEV.c,
+				Upstream/SONYEMDV.c,
+				Upstream/VIA2EMDV.c,
+				Upstream/VIAEMDEV.c,
+				Upstream/VIDEMDEV.c,
+			);
+			target = A0360400000000000000000C /* Mini vMac Tests */;
+		};
+		A0360400000000000000000D /* Exceptions for "Mac" folder in "Mini vMac Mac" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = A0360400000000000000000A /* Mini vMac Mac */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A0360400000000000000000E /* Core */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A03604000000000000000009 /* Exceptions for "Core" folder in "Mini vMac Mac" target */,
+				A0360400000000000000000B /* Exceptions for "Core" folder in "Mini vMac Tests" target */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		A0360400000000000000000F /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A03604000000000000000010 /* Mac */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A0360400000000000000000D /* Exceptions for "Mac" folder in "Mini vMac Mac" target */,
+			);
+			path = Mac;
+			sourceTree = "<group>";
+		};
+		A03604000000000000000011 /* Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A03604000000000000000012 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A03604000000000000000013 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A03604000000000000000014 = {
+			isa = PBXGroup;
+			children = (
+				A03604000000000000000001 /* Version.xcconfig */,
+				A03604000000000000000002 /* BuildNumber.xcconfig */,
+				A03604000000000000000005 /* README.md */,
+				A03604000000000000000006 /* LICENSE.txt */,
+				A0360400000000000000000F /* Shared */,
+				A03604000000000000000010 /* Mac */,
+				A0360400000000000000000E /* Core */,
+				A03604000000000000000011 /* Tests */,
+				A03604000000000000000003 /* PrivateResourceURLs.example.h */,
+				A03604000000000000000004 /* bump_build_number.sh */,
+				A03604000000000000000015 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A03604000000000000000015 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A03604000000000000000007 /* Mini vMac.app */,
+				A03604000000000000000008 /* Mini vMac Tests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A0360400000000000000000A /* Mini vMac Mac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A03604000000000000000016 /* Build configuration list for PBXNativeTarget "Mini vMac Mac" */;
+			buildPhases = (
+				A03604000000000000000017 /* Sources */,
+				A03604000000000000000012 /* Frameworks */,
+				A03604000000000000000018 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A0360400000000000000000E /* Core */,
+				A0360400000000000000000F /* Shared */,
+				A03604000000000000000010 /* Mac */,
+			);
+			name = "Mini vMac Mac";
+			packageProductDependencies = (
+			);
+			productName = "Mini vMac Mac";
+			productReference = A03604000000000000000007 /* Mini vMac.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A0360400000000000000000C /* Mini vMac Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A03604000000000000000019 /* Build configuration list for PBXNativeTarget "Mini vMac Tests" */;
+			buildPhases = (
+				A0360400000000000000001A /* Sources */,
+				A03604000000000000000013 /* Frameworks */,
+				A0360400000000000000001B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A0360400000000000000000E /* Core */,
+				A0360400000000000000000F /* Shared */,
+				A03604000000000000000011 /* Tests */,
+			);
+			name = "Mini vMac Tests";
+			packageProductDependencies = (
+			);
+			productName = "Mini vMac Tests";
+			productReference = A03604000000000000000008 /* Mini vMac Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A0360400000000000000001C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2710;
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					A0360400000000000000000A = {
+						CreatedOnToolsVersion = 27.3;
+					};
+					A0360400000000000000000C = {
+						CreatedOnToolsVersion = 27.3;
+					};
+				};
+			};
+			buildConfigurationList = A0360400000000000000001D /* Build configuration list for PBXProject "Mini vMac" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				de,
+			);
+			mainGroup = A03604000000000000000014;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A03604000000000000000015 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A0360400000000000000000A /* Mini vMac Mac */,
+				A0360400000000000000000C /* Mini vMac Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A03604000000000000000018 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A0360400000000000000001B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A03604000000000000000017 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A0360400000000000000001A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A0360400000000000000001E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A03604000000000000000001 /* Version.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/Core/Host",
+					"$(PROJECT_DIR)/Core/Machine",
+					"$(PROJECT_DIR)/Core/Upstream",
+					"$(PROJECT_DIR)/Config",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "Shared/Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		A0360400000000000000001F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A03604000000000000000001 /* Version.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(PROJECT_DIR)/Core/Host",
+					"$(PROJECT_DIR)/Core/Machine",
+					"$(PROJECT_DIR)/Core/Upstream",
+					"$(PROJECT_DIR)/Config",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "Shared/Bridging-Header.h";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A03604000000000000000020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = 7V6H28ZHKW;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mac/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "GNU General Public License, version 2";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "de.cafe-megabyte.MinivMac.Mac";
+				PRODUCT_NAME = "Mini vMac";
+			};
+			name = Debug;
+		};
+		A03604000000000000000021 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = 7V6H28ZHKW;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Mac/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "GNU General Public License, version 2";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "de.cafe-megabyte.MinivMac.Mac";
+				PRODUCT_NAME = "Mini vMac";
+			};
+			name = Release;
+		};
+		A03604000000000000000022 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = 7V6H28ZHKW;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "de.cafe-megabyte.MinivMac.Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Debug;
+		};
+		A03604000000000000000023 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = 7V6H28ZHKW;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "de.cafe-megabyte.MinivMac.Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A03604000000000000000016 /* Build configuration list for PBXNativeTarget "Mini vMac Mac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A03604000000000000000020 /* Debug */,
+				A03604000000000000000021 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A03604000000000000000019 /* Build configuration list for PBXNativeTarget "Mini vMac Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A03604000000000000000022 /* Debug */,
+				A03604000000000000000023 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A0360400000000000000001D /* Build configuration list for PBXProject "Mini vMac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A0360400000000000000001E /* Debug */,
+				A0360400000000000000001F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A0360400000000000000001C /* Project object */;
+}

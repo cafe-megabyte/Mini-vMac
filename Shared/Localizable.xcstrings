@@ -1,0 +1,1394 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "“%@” could not be downloaded." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ konnte nicht geladen werden."
+          }
+        }
+      }
+    },
+    "“%@” is not a ROM of the %@." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%1$@“ ist kein ROM des %2$@."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "“%1$@” is not a ROM of the %2$@."
+          }
+        }
+      }
+    },
+    "%@ MB" : {
+      "comment" : "Memory size",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ MB"
+          }
+        }
+      }
+    },
+    "%@ of %@" : {
+      "comment" : "Progress of a download, for example “3 MB of 99 MB”",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ von %2$@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ of %2$@"
+          }
+        }
+      }
+    },
+    "%lld Colors" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Farben"
+          }
+        }
+      }
+    },
+    "%lld KB" : {
+      "comment" : "Memory size",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld KB"
+          }
+        }
+      }
+    },
+    "%lld pixels" : {
+      "comment" : "Width of an emulated pixel on the real screen",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Pixel"
+          }
+        }
+      }
+    },
+    "%lld×" : {
+      "comment" : "Speed of the emulated Mac as a multiple of the original one",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld×"
+          }
+        }
+      }
+    },
+    "About %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über %@"
+          }
+        }
+      }
+    },
+    "Actual Size" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Originalgröße"
+          }
+        }
+      }
+    },
+    "Add Disk Image" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk-Image hinzufügen"
+          }
+        }
+      }
+    },
+    "All changes to this disk since its first use are lost." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Änderungen an diesem Volume seit der ersten Verwendung gehen verloren."
+          }
+        }
+      }
+    },
+    "All changes to this disk since its first use are lost. The emulated Mac is restarted." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Änderungen an diesem Volume seit der ersten Verwendung gehen verloren. Der emulierte Mac wird neu gestartet."
+          }
+        }
+      }
+    },
+    "All drives of the emulated Mac are in use." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle Laufwerke des emulierten Mac sind belegt."
+          }
+        }
+      }
+    },
+    "Automatic" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Automatisch"
+          }
+        }
+      }
+    },
+    "Based on Mini vMac 36.04 by Paul C. Pratt and others, a descendant of vMac by Philip Cummins.\nFree software under the GNU General Public License, version 2." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basiert auf Mini vMac 36.04 von Paul C. Pratt und anderen, einem Nachfolger von vMac von Philip Cummins.\nFreie Software unter der GNU General Public License, Version 2."
+          }
+        }
+      }
+    },
+    "Black and White" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schwarzweiß"
+          }
+        }
+      }
+    },
+    "Black and white, for the systems 1 to 7.5." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schwarzweiß, für die Systeme 1 bis 7.5."
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbrechen"
+          }
+        }
+      }
+    },
+    "Capture Mouse in Full Screen" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maus im Vollbild festhalten"
+          }
+        }
+      }
+    },
+    "Capture System Shortcuts" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systemkurzbefehle abfangen"
+          }
+        }
+      }
+    },
+    "Capture the mouse in full screen" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maus im Vollbild festhalten"
+          }
+        }
+      }
+    },
+    "Changes apply at the next start of the emulated Mac." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Änderungen gelten ab dem nächsten Start des emulierten Mac."
+          }
+        }
+      }
+    },
+    "Check the settings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Überprüfe die Einstellungen."
+          }
+        }
+      }
+    },
+    "Choose a ROM file in the settings." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle eine ROM-Datei in den Einstellungen."
+          }
+        }
+      }
+    },
+    "Choose Disk Image…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk-Image auswählen …"
+          }
+        }
+      }
+    },
+    "Choose the ROM file of a %@." : {
+      "comment" : "The argument is a product name such as Macintosh Plus.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wähle die ROM-Datei eines %@."
+          }
+        }
+      }
+    },
+    "Choose…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auswählen …"
+          }
+        }
+      }
+    },
+    "Close Window" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenster schließen"
+          }
+        }
+      }
+    },
+    "Colors:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Farben:"
+          }
+        }
+      }
+    },
+    "Computer" : {
+      "comment" : "Settings pane",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Computer"
+          }
+        }
+      }
+    },
+    "Connecting…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbinden …"
+          }
+        }
+      }
+    },
+    "Copy" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kopieren"
+          }
+        }
+      }
+    },
+    "Cut" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausschneiden"
+          }
+        }
+      }
+    },
+    "Disk Image" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk-Image"
+          }
+        }
+      }
+    },
+    "Disks" : {
+      "comment" : "Settings pane",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volumes"
+          }
+        }
+      }
+    },
+    "Disks of the %@:" : {
+      "comment" : "The argument is a product name such as Macintosh Plus.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volumes des %@:"
+          }
+        }
+      }
+    },
+    "Display" : {
+      "comment" : "Settings pane",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Anzeige"
+          }
+        }
+      }
+    },
+    "Double Size" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doppelte Größe"
+          }
+        }
+      }
+    },
+    "Download Startup Disk" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startvolume laden"
+          }
+        }
+      }
+    },
+    "Downloading “%@”" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "„%@“ wird geladen"
+          }
+        }
+      }
+    },
+    "Edit" : {
+      "comment" : "Menu title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bearbeiten"
+          }
+        }
+      }
+    },
+    "Eject a disk first." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wirf zuerst ein Volume aus."
+          }
+        }
+      }
+    },
+    "Emulator" : {
+      "comment" : "Menu title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emulator"
+          }
+        }
+      }
+    },
+    "Enter Full Screen" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vollbildmodus"
+          }
+        }
+      }
+    },
+    "Exchange" : {
+      "comment" : "Name of the exchange disk\nSettings pane for the exchange of files",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Austausch"
+          }
+        }
+      }
+    },
+    "Exchange disk:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Austausch-Diskette:"
+          }
+        }
+      }
+    },
+    "File" : {
+      "comment" : "Menu title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ablage"
+          }
+        }
+      }
+    },
+    "Folder:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ordner:"
+          }
+        }
+      }
+    },
+    "Full screen:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vollbild:"
+          }
+        }
+      }
+    },
+    "Hide %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ ausblenden"
+          }
+        }
+      }
+    },
+    "Hide Others" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Andere ausblenden"
+          }
+        }
+      }
+    },
+    "If the picture is still black and white, choose the colors in the Monitors control panel." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Falls das Bild noch schwarzweiß ist, wähle die Farben im Kontrollfeld „Monitore“."
+          }
+        }
+      }
+    },
+    "Insert" : {
+      "comment" : "Button that inserts a disk into the emulated Mac",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einlegen"
+          }
+        }
+      }
+    },
+    "Insert Disk Image…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk-Image einlegen …"
+          }
+        }
+      }
+    },
+    "Insert Exchange Disk" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Austausch-Diskette einlegen"
+          }
+        }
+      }
+    },
+    "Insert the exchange disk at the start" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Austausch-Diskette beim Start einlegen"
+          }
+        }
+      }
+    },
+    "It is already in use by an emulated Mac." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Es wird bereits von einem emulierten Mac verwendet."
+          }
+        }
+      }
+    },
+    "macOS must allow the capture of system shortcuts." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS muss das Abfangen der Systemkurzbefehle erlauben."
+          }
+        }
+      }
+    },
+    "Memory:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speicher:"
+          }
+        }
+      }
+    },
+    "Millions of Colors" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "16,7 Mio. Farben"
+          }
+        }
+      }
+    },
+    "Minimize" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Dock ablegen"
+          }
+        }
+      }
+    },
+    "Missing" : {
+      "comment" : "The file of a disk image does not exist",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehlt"
+          }
+        }
+      }
+    },
+    "Model:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modell:"
+          }
+        }
+      }
+    },
+    "Needs 32-Bit QuickDraw, which is part of System 7. Without it the picture stays black and white." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Benötigt 32-Bit QuickDraw, einen Bestandteil von System 7. Ohne diese Erweiterung bleibt das Bild schwarzweiß."
+          }
+        }
+      }
+    },
+    "No Free Drive" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kein freies Laufwerk"
+          }
+        }
+      }
+    },
+    "None" : {
+      "comment" : "No ROM file is selected",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine"
+          }
+        }
+      }
+    },
+    "Open “Accessibility” in System Settings, choose %@ and allow it to control all apps. Shortcuts such as Command-Tab then go to the emulated Mac while its window is active." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffne „Bedienungshilfen“ in den Systemeinstellungen, wähle %@ und erlaube die Steuerung aller Apps. Kurzbefehle wie Befehl-Tab gehen dann an den emulierten Mac, solange dessen Fenster aktiv ist."
+          }
+        }
+      }
+    },
+    "Open System Settings" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Systemeinstellungen öffnen"
+          }
+        }
+      }
+    },
+    "Original" : {
+      "comment" : "Speed of the emulated Mac",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original"
+          }
+        }
+      }
+    },
+    "Paste" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einsetzen"
+          }
+        }
+      }
+    },
+    "Pause" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pause"
+          }
+        }
+      }
+    },
+    "Pixel size:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixelgröße:"
+          }
+        }
+      }
+    },
+    "Play the sound of the emulated Mac" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ton des emulierten Mac wiedergeben"
+          }
+        }
+      }
+    },
+    "Press Interrupt Switch" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unterbrechungstaste drücken"
+          }
+        }
+      }
+    },
+    "Quit %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ beenden"
+          }
+        }
+      }
+    },
+    "Quit Anyway" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trotzdem beenden"
+          }
+        }
+      }
+    },
+    "Redo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiederholen"
+          }
+        }
+      }
+    },
+    "Reduce processor load when idle" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prozessorlast im Leerlauf verringern"
+          }
+        }
+      }
+    },
+    "Remove Disk Image" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disk-Image entfernen"
+          }
+        }
+      }
+    },
+    "Resolution:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auflösung:"
+          }
+        }
+      }
+    },
+    "Restart" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neustart"
+          }
+        }
+      }
+    },
+    "Restart Anyway" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trotzdem neu starten"
+          }
+        }
+      }
+    },
+    "Restore" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wiederherstellen"
+          }
+        }
+      }
+    },
+    "Restore Original State…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Originalzustand wiederherstellen …"
+          }
+        }
+      }
+    },
+    "Restore the original state of “%@”?" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Originalzustand von „%@“ wiederherstellen?"
+          }
+        }
+      }
+    },
+    "ROM:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ROM:"
+          }
+        }
+      }
+    },
+    "Scaling:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skalierung:"
+          }
+        }
+      }
+    },
+    "Select All" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alles auswählen"
+          }
+        }
+      }
+    },
+    "Settings…" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einstellungen …"
+          }
+        }
+      }
+    },
+    "Sharp" : {
+      "comment" : "Scaling of the picture",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scharf"
+          }
+        }
+      }
+    },
+    "Sharp, whole multiples only" : {
+      "comment" : "Scaling of the picture",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scharf, nur ganze Vielfache"
+          }
+        }
+      }
+    },
+    "Show All" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alle einblenden"
+          }
+        }
+      }
+    },
+    "Show Data Folder in Finder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenordner im Finder zeigen"
+          }
+        }
+      }
+    },
+    "Show Exchange Folder in Finder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Austauschordner im Finder zeigen"
+          }
+        }
+      }
+    },
+    "Show in Finder" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Im Finder zeigen"
+          }
+        }
+      }
+    },
+    "Shut it down or eject its disks first. Otherwise the disks may be damaged, and unsaved work is lost." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schalte ihn zuerst aus oder wirf seine Volumes aus. Sonst können die Volumes beschädigt werden, und nicht gesicherte Arbeit geht verloren."
+          }
+        }
+      }
+    },
+    "Size of the Window" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Größe des Fensters"
+          }
+        }
+      }
+    },
+    "Smooth" : {
+      "comment" : "Scaling of the picture",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Weich"
+          }
+        }
+      }
+    },
+    "Some files are not on the exchange disk." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Einige Dateien sind nicht auf der Austausch-Diskette."
+          }
+        }
+      }
+    },
+    "Sound:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ton:"
+          }
+        }
+      }
+    },
+    "Speed" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geschwindigkeit"
+          }
+        }
+      }
+    },
+    "Speed:" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Geschwindigkeit:"
+          }
+        }
+      }
+    },
+    "Start" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Starten"
+          }
+        }
+      }
+    },
+    "Startup Disk" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Startvolume"
+          }
+        }
+      }
+    },
+    "The app makes a disk with the files of the folder. What the emulated Mac changes on it gets back into the folder. To add new files from the folder, eject the disk and choose “Insert Exchange Disk” in the File menu." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die App erstellt eine Diskette mit den Dateien des Ordners. Was der emulierte Mac darauf ändert, gelangt zurück in den Ordner. Um neue Dateien aus dem Ordner zu übernehmen, wirf die Diskette aus und wähle „Austausch-Diskette einlegen“ im Menü „Ablage“."
+          }
+        }
+      }
+    },
+    "The changes on the exchange disk could not be copied." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Änderungen auf der Austausch-Diskette konnten nicht kopiert werden."
+          }
+        }
+      }
+    },
+    "The disk image “%@” cannot be used." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Disk-Image „%@“ kann nicht verwendet werden."
+          }
+        }
+      }
+    },
+    "The disk image could not be restored." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Disk-Image konnte nicht wiederhergestellt werden."
+          }
+        }
+      }
+    },
+    "The downloaded archive is damaged or does not contain the expected file." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das geladene Archiv ist beschädigt oder enthält nicht die erwartete Datei."
+          }
+        }
+      }
+    },
+    "The emulated Mac could not be started." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der emulierte Mac konnte nicht gestartet werden."
+          }
+        }
+      }
+    },
+    "The emulated Mac is still running." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der emulierte Mac läuft noch."
+          }
+        }
+      }
+    },
+    "The emulated Mac slows down while it waits for input. Turn this off if games or other programs run too slowly or not smoothly." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der emulierte Mac läuft langsamer, solange er auf Eingaben wartet. Schalte dies aus, falls Spiele oder andere Programme zu langsam laufen oder ruckeln."
+          }
+        }
+      }
+    },
+    "The emulated Mac starts from the first disk. Drag the disks to change their order. Before a disk image is used for the first time, the app keeps a copy of its original state." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der emulierte Mac startet vom ersten Volume. Ziehe die Volumes, um ihre Reihenfolge zu ändern. Bevor ein Disk-Image zum ersten Mal verwendet wird, bewahrt die App eine Kopie des Originalzustands auf."
+          }
+        }
+      }
+    },
+    "The emulated screen gets the size that the window has at the start." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der emulierte Bildschirm erhält die Größe, die das Fenster beim Start hat."
+          }
+        }
+      }
+    },
+    "The exchange disk could not be created." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Austausch-Diskette konnte nicht erstellt werden."
+          }
+        }
+      }
+    },
+    "The file does not exist or cannot be read." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Datei existiert nicht oder kann nicht gelesen werden."
+          }
+        }
+      }
+    },
+    "The file must be an unchanged copy with %lld KB." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Datei muss eine unveränderte Kopie mit %lld KB sein."
+          }
+        }
+      }
+    },
+    "The original Macintosh of 1984, for systems up to 3." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der erste Macintosh von 1984, für Systeme bis 3."
+          }
+        }
+      }
+    },
+    "The server answered with the error %lld." : {
+      "comment" : "Download error. The number is an HTTP status code such as 404.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der Server antwortete mit dem Fehler %lld."
+          }
+        }
+      }
+    },
+    "The window enlarges the emulated screen and keeps its proportions." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Das Fenster vergrößert den emulierten Bildschirm und behält dessen Seitenverhältnis bei."
+          }
+        }
+      }
+    },
+    "There is no ROM for the %@." : {
+      "comment" : "The argument is a product name such as Macintosh Plus.",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Es gibt kein ROM für den %@."
+          }
+        }
+      }
+    },
+    "They are too large or not suitable: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sie sind zu groß oder nicht geeignet: %@"
+          }
+        }
+      }
+    },
+    "This disk has only 400 KB and no folders: %@" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Diskette hat nur 400 KB und keine Ordner: %@"
+          }
+        }
+      }
+    },
+    "Thousands of Colors" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "32.768 Farben"
+          }
+        }
+      }
+    },
+    "Turn on %@ in System Settings under “Accessibility”. Shortcuts such as Command-Tab then go to the emulated Mac while its window is active." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aktiviere %@ in den Systemeinstellungen unter „Bedienungshilfen“. Kurzbefehle wie Befehl-Tab gehen dann an den emulierten Mac, solange dessen Fenster aktiv ist."
+          }
+        }
+      }
+    },
+    "Undo" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Widerrufen"
+          }
+        }
+      }
+    },
+    "Unlimited" : {
+      "comment" : "Speed of the emulated Mac",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unbegrenzt"
+          }
+        }
+      }
+    },
+    "Use full screen" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vollbild verwenden"
+          }
+        }
+      }
+    },
+    "View" : {
+      "comment" : "Menu title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Darstellung"
+          }
+        }
+      }
+    },
+    "While the emulated Mac has the keyboard, hold down the Fn or Globe key to reach the menu bar. Fn-F switches full screen on and off." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Solange der emulierte Mac die Tastatur hat, erreichst du die Menüleiste mit gedrückter Fn- bzw. Globus-Taste. Fn-F schaltet das Vollbild ein und aus."
+          }
+        }
+      }
+    },
+    "Window" : {
+      "comment" : "Menu title",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenster"
+          }
+        }
+      }
+    },
+    "With colors and larger screens, for the systems 6 and 7." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit Farben und größeren Bildschirmen, für die Systeme 6 und 7."
+          }
+        }
+      }
+    },
+    "Write Protected" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Schreibgeschützt"
+          }
+        }
+      }
+    },
+    "Zoom" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoomen"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
