@@ -50,6 +50,8 @@ The app keeps its files in `~/Library/Application Support/Mini vMac` (File > Sho
 - **Original state:** Before a disk image is used for the first time, the app makes a copy of it, which takes almost no
   space on APFS. The settings for the disks can restore this state.
 - **Disk images** can also be dropped on the window. Raw images and Disk Copy 4.2 images work.
+- **Size of the screen:** If the resolution follows the window, restart the emulated Mac after changing the size of the
+  window. Its own Restart command is enough. This also applies changed settings for the memory, the colors and the ROM.
 - **Shut down the emulated Mac** before you quit, as you would with a real one.
 
 ### Exchanging files

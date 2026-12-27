@@ -12,7 +12,7 @@ import Testing
 @Suite(.serialized) struct EmulatorTests {
     private nonisolated final class Marker {}
 
-    private nonisolated static let rom = Bundle(for: Marker.self).url(forResource: "Mac 128K", withExtension: "ROM")
+    nonisolated static let rom = Bundle(for: Marker.self).url(forResource: "Mac 128K", withExtension: "ROM")
     private nonisolated static let disk = Bundle(for: Marker.self).url(forResource: "System 1", withExtension: "img")
 
     /// The same start twice in one process: all variables of the core must be reset in between.

@@ -22,7 +22,7 @@ protocol EmulatorDelegate: AnyObject {
 
 /// Runs the emulated Mac in a thread of its own.
 final class Emulator {
-    struct Configuration: Sendable {
+    struct Configuration: Equatable, Sendable {
         var model: MacModel
         var ramSize: Int
         var resolution: Resolution

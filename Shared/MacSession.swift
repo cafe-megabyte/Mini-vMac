@@ -73,12 +73,26 @@ final class MacSession: EmulatorDelegate {
     // MARK: Start and stop
 
     func start() async {
+        await start(settings.model)
+    }
+
+    /// The current settings of a model. Returns nil if there is no ROM.
+    private func configuration(for model: MacModel) -> Emulator.Configuration? {
+        guard let rom = resources.rom(for: model) else { return nil }
+        let machine = settings[model]
+        let resolution = machine.resolution
+            ?? delegate?.sessionResolutionForWindow(self, model: model, bitsPerPixel: machine.bitsPerPixel)
+            ?? model.standardResolution
+        return .init(model: model, ramSize: machine.ramSize, resolution: resolution,
+                     bitsPerPixel: machine.bitsPerPixel, rom: rom)
+    }
+
+    private func start(_ model: MacModel) async {
         guard !isRunning, !isStarting else { return }
         isStarting = true
         defer { isStarting = false }
-        let model = settings.model
         let machine = settings[model]
-        guard let rom = resources.rom(for: model) else {
+        guard resources.hasROM(for: model) else {
             delegate?.session(self, didFailWith: String(localized: "There is no ROM for the \(model.name).",
                                                         comment: "The argument is a product name such as Macintosh Plus."),
                               message: String(localized: "Choose a ROM file in the settings."))
@@ -92,13 +106,14 @@ final class MacSession: EmulatorDelegate {
         if settings.usesExchangeDisk {
             await makeExchangeDisk()
         }
-        let resolution = machine.resolution
-            ?? delegate?.sessionResolutionForWindow(self, model: model, bitsPerPixel: machine.bitsPerPixel)
-            ?? model.standardResolution
+        // Only now, because the size of the window may have changed in the meantime
+        guard let configuration = configuration(for: model) else {
+            self.model = nil
+            return
+        }
         emulator.speed = machine.speed
         emulator.restsWhenIdle = settings.restsWhenIdle
-        emulator.start(.init(model: model, ramSize: machine.ramSize, resolution: resolution,
-                             bitsPerPixel: machine.bitsPerPixel, rom: rom))
+        emulator.start(configuration)
         insertConfiguredDisks()
         insertPreparedExchangeDisk()
         sound.isPlaying = settings.isSoundOn
@@ -113,9 +128,9 @@ final class MacSession: EmulatorDelegate {
         isStopping = false
     }
 
-    func restart() async {
+    private func restart(_ model: MacModel) async {
         await stop()
-        await start()
+        await start(model)
     }
 
     /// Inserts the disks of the settings, except for those that are in a drive already.
@@ -294,6 +309,13 @@ final class MacSession: EmulatorDelegate {
     }
 
     func emulatorDidRestart(_ emulator: Emulator) {
+        guard !isStopping else { return }
+        // The core cannot change the resolution or the memory while it is running. Mac OS has just been shut down, so
+        // this is the moment to start it again with the current settings.
+        if let model, let configuration = configuration(for: model), configuration != emulator.configuration {
+            Task { await restart(model) }
+            return
+        }
         insertConfiguredDisks()
         if settings.usesExchangeDisk {
             Task { await insertExchangeDisk() }

@@ -52,6 +52,7 @@ final class ScreenView: NSView {
                 displayLink = link
             }
             needsLayout = true
+            window?.invalidateCursorRects(for: self)
         }
     }
 
@@ -108,7 +109,6 @@ final class ScreenView: NSView {
             // The nearest neighbour would drop whole lines when shrinking
             screenLayer.minificationFilter = .linear
         }
-        window?.invalidateCursorRects(for: self)
     }
 
     override func viewDidChangeBackingProperties() {
@@ -119,9 +119,17 @@ final class ScreenView: NSView {
     // MARK: Mouse
 
     override func resetCursorRects() {
-        // Mac OS draws its own pointer
+        // Mac OS draws its own pointer. It stays at the edge of the screen while the mouse is in the black area around it.
         if resolution != nil {
-            addCursorRect(screenFrame, cursor: hiddenCursor)
+            addCursorRect(bounds, cursor: hiddenCursor)
+        }
+    }
+
+    // AppKit sets the cursor only when the mouse enters the cursor rectangle. If anything else shows the arrow in the
+    // meantime, it would stay visible next to the pointer of Mac OS until the mouse has left the window.
+    private func keepCursorHidden(at location: NSPoint) {
+        if bounds.contains(location) {
+            hiddenCursor.set()
         }
     }
 
@@ -133,6 +141,8 @@ final class ScreenView: NSView {
             isPointerCentered = false
             pointerLocation = convert(window.mouseLocationOutsideOfEventStream, from: nil)
             keepPointerInside()
+            // The mouse may come from the menu bar and has not moved yet
+            keepCursorHidden(at: pointerLocation)
         }
     }
 
@@ -182,6 +192,7 @@ final class ScreenView: NSView {
         let screen = screenFrame
         guard let resolution, !screen.isEmpty else { return }
         let location = convert(event.locationInWindow, from: nil)
+        keepCursorHidden(at: location)
         if isMouseCaptured {
             forwardMovement(to: location, resolution: resolution, in: screen)
             return
