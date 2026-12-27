@@ -13,11 +13,7 @@ final class ScreenView: NSView {
     private var frames: ScreenFrames?
     private var displayLink: CADisplayLink?
 
-    // While the mouse is captured
-    private var pointerLocation = NSPoint.zero // where the last event has left the invisible pointer
-    private var centeredFromLocation = NSPoint.zero // where it was before it was moved back to the center
-    private var isPointerCentered = false // events from before that may still arrive
-    private var mouseRest = CGVector.zero // movement of less than an emulated pixel
+    private var mouseRest = CGVector.zero // movement of less than an emulated pixel while the mouse is captured
 
     override init(frame: NSRect) {
         super.init(frame: frame)
@@ -134,52 +130,36 @@ final class ScreenView: NSView {
     }
 
     /// Sends only the movement of the mouse, so that the emulated Mac has it for itself.
+    ///
+    /// The pointer of macOS is disconnected from the mouse and waits invisibly in the center. If it moved, it would reach
+    /// the edge of the display, where macOS shows the arrow again, even if the app has hidden it. Always end this when
+    /// the app or its space is no longer active, or the mouse would not work in Mission Control and other apps.
     var isMouseCaptured = false {
         didSet {
-            guard isMouseCaptured != oldValue, isMouseCaptured, let window else { return }
-            mouseRest = .zero
-            isPointerCentered = false
-            pointerLocation = convert(window.mouseLocationOutsideOfEventStream, from: nil)
-            keepPointerInside()
-            // The mouse may come from the menu bar and has not moved yet
-            keepCursorHidden(at: pointerLocation)
+            guard isMouseCaptured != oldValue else { return }
+            if isMouseCaptured {
+                mouseRest = .zero
+                movePointerToCenter()
+                NSCursor.hide()
+                hiddenCursor.set() // the pointer may come from the menu bar
+            } else {
+                NSCursor.unhide()
+            }
+            CGAssociateMouseAndMouseCursorPosition(isMouseCaptured ? 0 : 1)
         }
     }
 
-    // The pointer is moved back to the center long before it reaches an edge of the screen. It is not disconnected
-    // from the mouse, so that it still works in Mission Control or other spaces.
-    private func keepPointerInside() {
-        guard let window, !bounds.insetBy(dx: bounds.width / 3, dy: bounds.height / 3).contains(pointerLocation) else {
-            return
-        }
-        centeredFromLocation = pointerLocation
-        pointerLocation = NSPoint(x: bounds.midX.rounded(.down), y: bounds.midY.rounded(.down))
-        isPointerCentered = true
-        let location = window.convertPoint(toScreen: convert(pointerLocation, to: nil))
+    private func movePointerToCenter() {
+        guard let window else { return }
+        let location = window.convertPoint(toScreen: convert(NSPoint(x: bounds.midX, y: bounds.midY), to: nil))
         let screenHeight = NSScreen.screens.first?.frame.maxY ?? 0
         CGWarpMouseCursorPosition(CGPoint(x: location.x, y: screenHeight - location.y))
         CGAssociateMouseAndMouseCursorPosition(1) // or macOS would ignore the mouse for a moment
     }
 
-    private func forwardMovement(to location: NSPoint, resolution: Resolution, in screen: NSRect) {
-        var origin = pointerLocation
-        if isPointerCentered {
-            let distance = hypot(location.x - pointerLocation.x, location.y - pointerLocation.y)
-            if hypot(location.x - centeredFromLocation.x, location.y - centeredFromLocation.y) < distance {
-                // This event is from before the pointer was moved to the center
-                origin = centeredFromLocation
-                centeredFromLocation = location
-            } else {
-                isPointerCentered = false
-            }
-        }
-        if origin == pointerLocation {
-            pointerLocation = location
-            keepPointerInside()
-        }
-
-        mouseRest.dx += (location.x - origin.x) * CGFloat(resolution.width) / screen.width
-        mouseRest.dy += (origin.y - location.y) * CGFloat(resolution.height) / screen.height
+    private func forwardMovement(_ event: NSEvent, resolution: Resolution, in screen: NSRect) {
+        mouseRest.dx += event.deltaX * CGFloat(resolution.width) / screen.width
+        mouseRest.dy += event.deltaY * CGFloat(resolution.height) / screen.height
         let x = mouseRest.dx.rounded(.towardZero), y = mouseRest.dy.rounded(.towardZero)
         mouseRest.dx -= x
         mouseRest.dy -= y
@@ -191,12 +171,12 @@ final class ScreenView: NSView {
     private func forwardLocation(_ event: NSEvent) {
         let screen = screenFrame
         guard let resolution, !screen.isEmpty else { return }
-        let location = convert(event.locationInWindow, from: nil)
-        keepCursorHidden(at: location)
         if isMouseCaptured {
-            forwardMovement(to: location, resolution: resolution, in: screen)
+            forwardMovement(event, resolution: resolution, in: screen)
             return
         }
+        let location = convert(event.locationInWindow, from: nil)
+        keepCursorHidden(at: location)
         let x = (location.x - screen.minX) * CGFloat(resolution.width) / screen.width
         let y = (screen.maxY - location.y) * CGFloat(resolution.height) / screen.height
         EmulatorMouseMoveTo(Int32(max(0, min(x, CGFloat(resolution.width - 1)))),
@@ -205,7 +185,9 @@ final class ScreenView: NSView {
 
     private func forwardButton(_ event: NSEvent, down: Bool) {
         guard resolution != nil else { return }
-        forwardLocation(event)
+        if !isMouseCaptured { // a click is not a movement
+            forwardLocation(event)
+        }
         EmulatorMouseButton(down)
     }
 
